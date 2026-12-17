@@ -1,0 +1,21 @@
+[package]
+name = "codepoint-strings"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Python code-point strings and checked regex projection, including isolated surrogates"
+
+[dependencies]
+fancy-regex = "=0.17.0"
+regex-syntax = "=0.8.11"
+
+[profile.dev]
+debug = "line-tables-only"
+incremental = false
+
+[profile.test]
+debug = "line-tables-only"
+incremental = false
+
+[lib]
+name = "python_codepoints"
